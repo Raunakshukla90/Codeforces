@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 72 | 39 |
+| 73 | 39 |
 
 ---
 
@@ -45,7 +45,7 @@
 - [probabilities](#probabilities) (1)
 - [schedules](#schedules) (1)
 - [shortest paths](#shortest-paths) (1)
-- [sortings](#sortings) (3)
+- [sortings](#sortings) (4)
 - [string suffix structures](#string-suffix-structures) (1)
 - [strings](#strings) (12)
 - [ternary search](#ternary-search) (1)
@@ -365,6 +365,7 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 131E | [Yet Another Task with Queens](https://codeforces.com/contest/131/problem/E) | 1700 | [C++17 (GCC 7-32)](https://github.com/Raunakshukla90/Codeforces/blob/HEAD/131/E%20-%20Yet%20Another%20Task%20with%20Queens/solution.cpp) |
 | 1896A | [Jagged Swaps](https://codeforces.com/contest/1896/problem/A) | 800 | [C++20 (GCC 13-64)](https://github.com/Raunakshukla90/Codeforces/blob/HEAD/1896/A%20-%20Jagged%20Swaps/solution.cpp) |
 | 1903A | [Halloumi Boxes](https://codeforces.com/contest/1903/problem/A) | 800 | [C++20 (GCC 13-64)](https://github.com/Raunakshukla90/Codeforces/blob/HEAD/1903/A%20-%20Halloumi%20Boxes/solution.cpp) |
 | 2283A | [Numbers on the Board](https://codeforces.com/contest/2283/problem/A) | Unrated | [C++20 (GCC 13-64)](https://github.com/Raunakshukla90/Codeforces/blob/HEAD/2283/A%20-%20Numbers%20on%20the%20Board/solution.cpp) |
